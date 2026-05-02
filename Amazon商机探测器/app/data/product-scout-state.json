@@ -1,0 +1,77 @@
+{
+  "candidatePool": [
+    {
+      "slug": "wooden-desk-organizer",
+      "name": "木质桌面收纳架",
+      "market": "Saudi",
+      "source": "发现商机",
+      "decision": "值得继续看",
+      "inCompare": true,
+      "verified": true,
+      "note": "结构差异点比较清楚，适合先做双尺寸打样。",
+      "nextStep": "补阿语关键词，再看手机槽和抽屉款的转化差异。",
+      "updatedAt": "2026-04-29 09:20"
+    },
+    {
+      "slug": "bamboo-drawer-dividers",
+      "name": "竹制抽屉分隔条",
+      "market": "Saudi",
+      "source": "机会列表",
+      "decision": "可以观察",
+      "inCompare": true,
+      "verified": false,
+      "note": "需求不弱，但同质化偏高，需要靠套装数和尺寸解释切入。",
+      "nextStep": "复核差评里的弹簧松脱和尺寸不符问题。",
+      "updatedAt": "2026-04-29 09:11"
+    },
+    {
+      "slug": "acacia-serving-tray",
+      "name": "相思木手柄托盘",
+      "market": "UAE",
+      "source": "关键词诊断",
+      "decision": "可以观察",
+      "inCompare": false,
+      "verified": true,
+      "note": "价格带健康，但包装保护和季节性需要二次验证。",
+      "nextStep": "核对礼赠季后的波动，再决定是否继续。",
+      "updatedAt": "2026-04-29 09:15"
+    },
+    {
+      "slug": "wood-laptop-stand",
+      "name": "木质笔记本增高架",
+      "market": "Saudi",
+      "source": "关键词诊断",
+      "decision": "暂不优先",
+      "inCompare": false,
+      "verified": false,
+      "note": "搜索量不低，但竞争偏成熟，不建议排在首批。",
+      "nextStep": "除非找到折叠结构差异，否则先放次优池。",
+      "updatedAt": "2026-04-29 09:08"
+    }
+  ],
+  "compareByMarket": {
+    "sa": [
+      "wooden-desk-organizer",
+      "bamboo-drawer-dividers"
+    ]
+  },
+  "settings": {
+    "defaultMarketKey": "sa",
+    "minimumPriceSar": 30,
+    "trendThreshold": 20,
+    "reviewThreshold": 220,
+    "concentrationThreshold": 50,
+    "defaultSampleSize": 1000,
+    "defaultEvidenceCount": 25,
+    "googleRelatedLimit": 20,
+    "amazonRelatedLimit": 50,
+    "amazonRelatedDepth": 1,
+    "requestCapPerRun": 30
+  },
+  "integration": {
+    "mode": "mock",
+    "dataforseoBaseUrl": "https://api.dataforseo.com",
+    "dataforseoLogin": "",
+    "dataforseoPassword": ""
+  }
+}
